@@ -1,0 +1,240 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #edf3fb;
+    padding: 25px;
+}
+
+.login-container {
+    width: 950px;
+    min-height: 570px;
+    display: flex;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(20, 55, 100, 0.12);
+}
+
+.welcome-section {
+    width: 45%;
+    background: linear-gradient(145deg, #123c75, #2476c9);
+    color: white;
+    padding: 65px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.school-logo {
+    width: 65px;
+    height: 65px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.welcome-section h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.welcome-section p {
+    color: #dceaff;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.welcome-footer {
+    margin-top: 65px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #dceaff;
+}
+
+.login-section {
+    width: 55%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px;
+}
+
+.login-content {
+    width: 100%;
+    max-width: 370px;
+}
+
+.welcome-label {
+    color: #2674c8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.login-content h2 {
+    font-size: 34px;
+    color: #17365d;
+    margin-top: 12px;
+}
+
+.subtitle {
+    color: #8995a5;
+    font-size: 13px;
+    margin: 12px 0 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #334b68;
+    margin-bottom: 9px;
+}
+
+input {
+    padding: 15px;
+    border: 1px solid #dce4ef;
+    border-radius: 7px;
+    margin-bottom: 22px;
+    outline: none;
+    font-size: 13px;
+}
+
+input:focus {
+    border-color: #2674c8;
+}
+
+button {
+    padding: 15px;
+    background: #2169b5;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #174f91;
+}
+
+.register-text {
+    text-align: center;
+    font-size: 12px;
+    color: #8995a5;
+    margin-top: 25px;
+}
+
+.register-text a {
+    color: #2169b5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 10px;
+    color: #a0aaba;
+    margin-top: 55px;
+}
+
+@media (max-width: 700px) {
+    .login-container {
+        flex-direction: column;
+    }
+
+    .welcome-section,
+    .login-section {
+        width: 100%;
+    }
+
+    .welcome-section {
+        padding: 40px 30px;
+    }
+
+    .welcome-footer {
+        margin-top: 30px;
+    }
+
+    .login-section {
+        padding: 40px 30px;
+    }
+}
+
+/* REGISTRATION PAGE */
+
+#registerForm input {
+    width: 100%;
+}
+
+#registerForm button {
+    margin-top: 5px;
+}
+
+.form-message {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 15px;
+    line-height: 1.5;
+}
+
+.form-message.success {
+    color: #16834a;
+}
+
+.form-message.error {
+    color: #dc3545;
+}
+
+#registerButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+    .login-content {
+        max-width: 100%;
+    }
+
+    .login-content h2 {
+        font-size: 29px;
+    }
+}
+
+#department {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+}
+
+#department:focus {
+    border-color: #3478f6;
+}

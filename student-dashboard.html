@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | Student Event Hub</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+      
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="school-logo">JP</div>
+                <div>
+                    <h2>STUDENT</h2>
+                    <p>EVENT HUB</p>
+                </div>
+            </div>
+
+            <nav class="navigation">
+                <a href="#dashboard" class="nav-link active">Dashboard</a>
+                <a href="#events" class="nav-link">Explore Events</a>
+                <a href="#registrations" class="nav-link">My Registrations</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <button id="logoutButton" class="logout-button">
+                    Logout
+                </button>
+                <p>© 2026 Student Event Hub</p>
+            </div>
+
+        </aside>
+
+
+        
+        <main class="main-content" id="dashboard">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+                <div>
+                    <span class="small-label">STUDENT PORTAL</span>
+                    <h2>Dashboard</h2>
+                </div>
+
+                <div class="profile-badge">
+                    <div class="profile-avatar" id="profileInitials">S</div>
+                    <div>
+                        <strong id="topbarName">Student</strong>
+                        <span>Student Account</span>
+                    </div>
+                </div>
+            </header>
+
+
+           
+            <section class="welcome-card">
+                <div>
+                    <span>WELCOME TO STUDENT EVENT HUB</span>
+                    <h1>Hello, <span id="studentName">Student</span>!</h1>
+                    <p>
+                        Discover school activities, explore events,
+                        and stay connected with your campus community.
+                    </p>
+                </div>
+
+                <div class="welcome-decoration">JP</div>
+            </section>
+
+
+           
+            <section class="section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>My Student Information</h2>
+                        <p>Your registered account details.</p>
+                    </div>
+                </div>
+
+                <div class="info-grid">
+
+                    <div class="info-card">
+                        <span>FULL NAME</span>
+                        <h3 id="infoName">Loading...</h3>
+                    </div>
+
+                    <div class="info-card">
+                        <span>STUDENT ID</span>
+                        <h3 id="infoStudentId">Loading...</h3>
+                    </div>
+
+                    <div class="info-card">
+                        <span>EMAIL ADDRESS</span>
+                        <h3 id="infoEmail">Loading...</h3>
+                    </div>
+
+                    <div class="info-card">
+                        <span>DEPARTMENT</span>
+                        <h3 id="infoDepartment">Loading...</h3>
+                    </div>
+
+                </div>
+
+                <p id="profileMessage" class="message"></p>
+
+            </section>
+
+
+            
+            <section class="section" id="events">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Upcoming Events</h2>
+                        <p>Stay updated with the latest school activities.</p>
+                    </div>
+                </div>
+
+               
+                <div id="eventsContainer" class="events-grid">
+                    <div class="empty-card">
+                        <div class="empty-icon">✦</div>
+                        <h3>Loading Events...</h3>
+                        <p>Please wait while we load school events.</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+           
+            <section class="section" id="registrations">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>My Registrations</h2>
+                        <p>Keep track of the events you joined.</p>
+                    </div>
+                </div>
+
+              
+                <div id="registrationsContainer" class="registrations-grid">
+                    <div class="empty-card">
+                        <div class="empty-icon">✓</div>
+                        <h3>Loading Registrations...</h3>
+                        <p>Please wait while we load your registrations.</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+           
+            <footer class="footer">
+                ST. JOHNPAUL II COLLEGE OF DAVAO
+                <br>
+                Student Event Hub © 2026
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script type="module" src="js/dashboard.js"></script>
+
+</body>
+</html>

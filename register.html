@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Student Event Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <section class="welcome-section">
+            <div class="school-logo">JP</div>
+
+            <h1>JOIN<br>THE HUB</h1>
+
+            <p>
+                Be part of the community.
+                Discover school events and stay connected
+                with ST.JOHNPAUL II COLLEGE of DAVAO.
+            </p>
+
+            <div class="welcome-footer">
+                ST.JOHNPAUL II COLLEGE OF DAVAO
+            </div>
+        </section>
+
+        <section class="login-section">
+
+            <div class="login-content">
+                <span class="welcome-label">CREATE YOUR ACCOUNT</span>
+
+                <h2>Register</h2>
+                <p class="subtitle">
+                    Create your student account to get started.
+                </p>
+
+                <form id="registerForm">
+
+                    <label for="fullName">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                    <label for="studentId">Student ID</label>
+                    <input
+                        type="text"
+                        id="studentId"
+                        placeholder="Enter your student ID"
+                        required
+                    >
+
+                    <label for="email">School Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="name@sjp2cd.edu.ph"
+                        required
+                    >
+
+                    <label for="department">Department / Course</label>
+                    <select id="department" required>
+                        <option value="" disabled selected>
+                            Select your department
+                        </option>
+                        <option value="BSIT">BSIT</option>
+                        <option value="BSN">BSN</option>
+                        <option value="CHK">CHK</option>
+                        <option value="CHTM">CHTM</option>
+                        <option value="CCJE">CCJE</option>
+                        <option value="COE">COE</option>
+                        <option value="EDUC">EDUC</option>
+                    </select>
+
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Create a password"
+                        minlength="8"
+                        required
+                    >
+
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        minlength="8"
+                        required
+                    >
+
+                    <button type="submit" id="registerButton">
+                        Create Account
+                    </button>
+
+                    <p id="registerMessage" class="form-message"></p>
+
+                </form>
+
+                <p class="register-text">
+                    Already have an account?
+                    <a href="index.html">Sign In</a>
+                </p>
+
+                <p class="copyright">
+                    © 2026 Student Event Hub. All rights reserved.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="js/auth.js"></script>
+
+</body>
+</html>

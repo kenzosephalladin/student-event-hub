@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Student Event Hub</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+    <aside class="sidebar">
+        <h2>JP EVENT HUB</h2>
+        <p>ADMIN PANEL</p>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#create-event">Create Event</a>
+            <a href="#manage-events">Manage Events</a>
+            <a href="#registered-students">Registered Students</a>
+        </nav>
+
+        <button id="logoutButton">Logout</button>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Manage your school's events and activities.</p>
+            </div>
+            <span>ADMINISTRATOR</span>
+        </header>
+
+       
+        <section id="dashboard" class="welcome-card">
+            <p>WELCOME BACK, ADMIN!</p>
+            <h2>Student Event Hub Management</h2>
+            <p>Create and organize activities for all departments.</p>
+        </section>
+
+       
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>Total Events</h3>
+                <h2 id="totalEvents">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Upcoming Events</h3>
+                <h2 id="upcomingEvents">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Registrations</h3>
+                <h2 id="totalRegistrations">0</h2>
+            </div>
+
+        </section>
+
+       
+        <section id="create-event" class="content-card">
+
+            <h2>Create New Event</h2>
+            <p>Add a new school activity to the Student Event Hub.</p>
+
+            <form id="eventForm">
+
+                <label for="eventName">Event Name</label>
+                <input
+                    type="text"
+                    id="eventName"
+                    placeholder="Enter event name"
+                    required
+                >
+
+                <label for="eventCategory">Event Category</label>
+                <select id="eventCategory" required>
+                    <option value="">Select category</option>
+                    <option value="Department">Department Event</option>
+                    <option value="Intramurals">Intramurals</option>
+                    <option value="School-wide">School-wide Event</option>
+                </select>
+
+                <label for="department">Eligible Department</label>
+                <select id="department">
+                    <option value="">All Departments</option>
+                    <option value="BSIT">BSIT</option>
+                    <option value="BSN">BSN</option>
+                    <option value="CHK">CHK</option>
+                    <option value="CHTM">CHTM</option>
+                    <option value="CCJE">CCJE</option>
+                    <option value="COE">COE</option>
+                    <option value="EDUC">EDUC</option>
+                </select>
+
+                <label for="eventDate">Schedule</label>
+                <input type="text" id="eventDate" value="TBA" readonly>
+
+                <label for="eventVenue">Venue</label>
+                <input type="text" id="eventVenue" value="Quadrangle" readonly>
+
+                <label for="eventDescription">Description</label>
+                <textarea
+                    id="eventDescription"
+                    rows="4"
+                    placeholder="Enter event description"
+                ></textarea>
+
+                <button type="submit" id="saveEventButton">
+                    Create Event
+                </button>
+
+                <p id="eventMessage"></p>
+
+            </form>
+
+        </section>
+
+      
+        <section id="manage-events" class="content-card">
+
+            <h2>Manage Events</h2>
+            <p>View and manage all registered school activities.</p>
+
+            <div id="adminEventsContainer">
+                Loading events...
+            </div>
+
+        </section>
+
+        
+        <section id="registered-students" class="content-card">
+
+            <div class="registrations-header">
+                <div>
+                    <h2>Registered Students</h2>
+                    <p>View students who registered for school events.</p>
+                </div>
+
+                <button
+                    type="button"
+                    id="refreshRegistrationsButton">
+                    Refresh
+                </button>
+            </div>
+
+            
+            <div class="registration-filters">
+
+                <input
+                    type="search"
+                    id="studentSearch"
+                    placeholder="Search name, student ID, email, or event..."
+                >
+
+                <select id="departmentFilter">
+                    <option value="">All Departments</option>
+                    <option value="BSIT">BSIT</option>
+                    <option value="BSN">BSN</option>
+                    <option value="CHK">CHK</option>
+                    <option value="CHTM">CHTM</option>
+                    <option value="CCJE">CCJE</option>
+                    <option value="COE">COE</option>
+                    <option value="EDUC">EDUC</option>
+                </select>
+
+            </div>
+
+            <div id="registeredStudentsContainer">
+                Loading registered students...
+            </div>
+
+        </section>
+
+        <!-- STUDENT DETAILS MODAL -->
+        <div id="studentDetailsModal" class="student-modal">
+
+            <div class="student-modal-content">
+
+                <div class="student-modal-header">
+                    <div>
+                        <h2>Student Details</h2>
+                        <p>Student profile and event registrations</p>
+                    </div>
+
+                    <button
+                        type="button"
+                        id="closeStudentModal"
+                        class="close-modal-button">
+                        &times;
+                    </button>
+                </div>
+
+                <div id="studentDetailsContent">
+                    Select a student to view details.
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer>
+            ST. JOHNPAUL II COLLEGE OF DAVAO<br>
+            Student Event Hub © 2026
+        </footer>
+
+    </main>
+
+</div>
+
+<script type="module" src="js/admin-dashboard.js"></script>
+
+</body>
+</html>

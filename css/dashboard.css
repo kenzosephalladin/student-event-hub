@@ -1,0 +1,591 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #102448;
+    --navy-light: #193762;
+    --blue: #2864e8;
+    --blue-light: #eaf1ff;
+    --background: #f4f7fc;
+    --white: #ffffff;
+    --text: #18243a;
+    --muted: #7b879b;
+    --border: #e8edf5;
+    --success: #16865b;
+    --shadow: 0 8px 30px rgba(24, 48, 85, 0.06);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 260px;
+    background: var(--navy);
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    height: 100vh;
+    z-index: 10;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 5px 10px 38px;
+}
+
+.school-logo {
+    width: 47px;
+    height: 47px;
+    background: linear-gradient(135deg, #4386ff, #2054d5);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.brand h2 {
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.brand p {
+    color: #9eb5d8;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 4px;
+}
+
+.navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.nav-link {
+    color: #b5c3d9;
+    text-decoration: none;
+    padding: 14px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white;
+    background: #254675;
+}
+
+.nav-link.active {
+    border-left: 3px solid #5d98ff;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.logout-button {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #405878;
+    border-radius: 10px;
+    background: transparent;
+    color: white;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.logout-button:hover {
+    background: #a83242;
+    border-color: #a83242;
+}
+
+.sidebar-bottom p {
+    text-align: center;
+    color: #8399b8;
+    font-size: 10px;
+    margin-top: 20px;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    padding: 35px 45px;
+    max-width: 1700px;
+}
+
+/* TOPBAR */
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.small-label {
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--blue);
+    letter-spacing: 2px;
+}
+
+.topbar h2 {
+    font-size: 25px;
+    margin-top: 6px;
+}
+
+.profile-badge {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    padding: 9px 16px;
+    border-radius: 13px;
+    box-shadow: var(--shadow);
+}
+
+.profile-avatar {
+    width: 40px;
+    height: 40px;
+    background: var(--blue-light);
+    color: var(--blue);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.profile-badge strong {
+    display: block;
+    font-size: 12px;
+}
+
+.profile-badge span {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+/* WELCOME CARD */
+
+.welcome-card {
+    background: linear-gradient(115deg, #16366b, #2864e8);
+    border-radius: 20px;
+    padding: 42px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 38px;
+    box-shadow: 0 12px 30px rgba(40, 100, 232, 0.17);
+}
+
+.welcome-card span {
+    color: #bcd3ff;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.welcome-card h1 {
+    font-size: 32px;
+    margin: 15px 0 12px;
+    line-height: 1.3;
+}
+
+.welcome-card p {
+    color: #d5e2ff;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.welcome-decoration {
+    font-size: 100px;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.12);
+    margin-right: 25px;
+}
+
+/* SECTIONS */
+
+.section {
+    margin-bottom: 38px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+/* STUDENT INFORMATION */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.info-card {
+    background: white;
+    padding: 24px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: 0.25s;
+}
+
+.info-card:hover {
+    transform: translateY(-3px);
+}
+
+.info-card span {
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--muted);
+    letter-spacing: 1.2px;
+}
+
+.info-card h3 {
+    font-size: 15px;
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* EVENT AND REGISTRATION CONTAINERS */
+
+.events-grid,
+.registrations-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* EVENT CARD */
+
+.event-card,
+.registration-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    transition: 0.25s;
+    min-width: 0;
+}
+
+.event-card:hover,
+.registration-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(24, 48, 85, 0.10);
+}
+
+.event-category {
+    display: inline-block;
+    padding: 7px 12px;
+    background: var(--blue-light);
+    color: var(--blue);
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.event-card h3,
+.registration-card h3 {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.event-card p,
+.registration-card p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+.event-details {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    border-top: 1px solid var(--border);
+    margin-top: 20px;
+    padding-top: 17px;
+}
+
+.event-details span {
+    font-size: 11px;
+    color: #53627a;
+}
+
+.register-event-button {
+    width: 100%;
+    border: none;
+    background: var(--blue);
+    color: white;
+    padding: 13px;
+    border-radius: 9px;
+    margin-top: 22px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.25s;
+}
+
+.register-event-button:hover:not(:disabled) {
+    background: #174fc9;
+}
+
+.register-event-button:disabled {
+    background: #dce3ed;
+    color: #738096;
+    cursor: not-allowed;
+}
+
+/* REGISTRATION CARD */
+
+.registration-card {
+    border-left: 4px solid var(--success);
+}
+
+.registration-card h3 {
+    color: var(--navy);
+}
+
+/* EMPTY STATES */
+
+.empty-card,
+.empty-state {
+    background: white;
+    border: 1px dashed #d6dfec;
+    border-radius: 16px;
+    padding: 38px 20px;
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+.empty-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
+    background: var(--blue-light);
+    color: var(--blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    margin: 0 auto 16px;
+}
+
+.empty-card h3,
+.empty-state h3 {
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.empty-card p,
+.empty-state p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* MESSAGES */
+
+.message {
+    color: #c0392b;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* FOOTER */
+
+.footer {
+    border-top: 1px solid var(--border);
+    padding-top: 25px;
+    margin-top: 45px;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.8;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .main-content {
+        padding: 30px 25px;
+    }
+
+    .sidebar {
+        width: 225px;
+    }
+
+    .main-content {
+        margin-left: 225px;
+        width: calc(100% - 225px);
+    }
+
+    .events-grid,
+    .registrations-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .dashboard-container {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .brand {
+        padding: 5px 5px 15px;
+    }
+
+    .navigation {
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 5px;
+    }
+
+    .nav-link {
+        white-space: nowrap;
+        font-size: 11px;
+        padding: 11px;
+    }
+
+    .sidebar-bottom {
+        margin-top: 15px;
+    }
+
+    .sidebar-bottom p {
+        margin-top: 10px;
+    }
+
+    .main-content {
+        width: 100%;
+        margin-left: 0;
+        padding: 22px 16px;
+    }
+
+    .topbar {
+        gap: 12px;
+    }
+
+    .topbar h2 {
+        font-size: 21px;
+    }
+
+    .profile-badge {
+        padding: 7px;
+    }
+
+    .profile-badge strong {
+        max-width: 105px;
+        overflow-wrap: anywhere;
+    }
+
+    .welcome-card {
+        padding: 28px 22px;
+    }
+
+    .welcome-card h1 {
+        font-size: 25px;
+    }
+
+    .welcome-decoration {
+        display: none;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .profile-badge span {
+        display: none;
+    }
+
+    .profile-badge strong {
+        max-width: 75px;
+        font-size: 10px;
+    }
+
+    .welcome-card h1 {
+        font-size: 22px;
+    }
+
+}

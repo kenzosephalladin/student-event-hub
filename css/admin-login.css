@@ -1,0 +1,255 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f7fc;
+    min-height: 100vh;
+}
+
+.login-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* LEFT SIDE */
+.welcome-section {
+    flex: 1;
+    min-height: 100vh;
+    padding: 65px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+    background:
+        linear-gradient(145deg, rgba(10, 25, 65, 0.96), rgba(24, 77, 170, 0.88)),
+        #10285f;
+    position: relative;
+    overflow: hidden;
+}
+
+.welcome-section::before,
+.welcome-section::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.welcome-section::before {
+    width: 450px;
+    height: 450px;
+    right: -150px;
+    top: -120px;
+}
+
+.welcome-section::after {
+    width: 350px;
+    height: 350px;
+    left: -150px;
+    bottom: -120px;
+}
+
+.school-logo {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-label {
+    color: #a9c9ff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.welcome-section h1 {
+    font-size: clamp(35px, 4vw, 58px);
+    line-height: 1.15;
+    font-weight: 800;
+    max-width: 600px;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-section .welcome-description {
+    color: #d2def5;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 480px;
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-footer {
+    color: #a9bce0;
+    font-size: 12px;
+    position: relative;
+    z-index: 1;
+}
+
+/* RIGHT SIDE */
+.login-section {
+    flex: 0 0 48%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 35px;
+    background: #f4f7fc;
+}
+
+.login-content {
+    width: 100%;
+    max-width: 420px;
+}
+
+.admin-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 18px;
+    background: #e6efff;
+    color: #245bb8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+    margin-bottom: 28px;
+}
+
+.login-content h2 {
+    color: #14294e;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #7a879d;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+#adminLoginForm {
+    display: flex;
+    flex-direction: column;
+}
+
+#adminLoginForm label {
+    color: #263957;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+#adminLoginForm input {
+    width: 100%;
+    height: 52px;
+    padding: 0 16px;
+    border: 1px solid #dce3ef;
+    border-radius: 10px;
+    outline: none;
+    background: white;
+    color: #263957;
+    font-family: inherit;
+    font-size: 14px;
+    margin-bottom: 23px;
+    transition: 0.2s ease;
+}
+
+#adminLoginForm input:focus {
+    border-color: #3478e5;
+    box-shadow: 0 0 0 4px rgba(52, 120, 229, 0.10);
+}
+
+#adminLoginForm input::placeholder {
+    color: #a8b2c2;
+}
+
+#adminLoginButton {
+    width: 100%;
+    height: 53px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2563c7, #174a9e);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: 0.2s ease;
+}
+
+#adminLoginButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 199, 0.25);
+}
+
+#adminLoginButton:active {
+    transform: translateY(0);
+}
+
+.form-message {
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.register-text {
+    text-align: center;
+    margin-top: 28px;
+    color: #8792a5;
+    font-size: 13px;
+}
+
+.register-text a {
+    color: #2563c7;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-top: 55px;
+    text-align: center;
+    color: #a0aabb;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .welcome-section {
+        display: none;
+    }
+
+    .login-section {
+        flex: 1;
+        padding: 35px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-content h2 {
+        font-size: 27px;
+    }
+
+    .login-section {
+        padding: 25px 20px;
+    }
+}

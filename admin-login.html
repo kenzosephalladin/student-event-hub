@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Student Event Hub</title>
+
+    <link rel="stylesheet" href="css/admin-login.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+       
+        <section class="welcome-section">
+
+            <div class="school-logo">
+                JP STUDENT EVENT HUB
+            </div>
+
+            <div>
+                <p class="welcome-label">ADMINISTRATOR PORTAL</p>
+
+                <h1>Manage Events.<br>Connect Students.</h1>
+
+                <p class="welcome-description">
+                    Welcome to the Student Event Hub Administration Portal.
+                    Manage school activities, organize events, and keep
+                    students updated with the latest campus happenings.
+                </p>
+            </div>
+
+            <div class="welcome-footer">
+                © 2026 JP Student Event Hub. All rights reserved.
+            </div>
+
+        </section>
+
+
+        
+        <section class="login-section">
+
+            <div class="login-content">
+
+                <div class="admin-icon">
+                    &#128274;
+                </div>
+
+                <h2>Admin Login</h2>
+
+                <p class="subtitle">
+                    Sign in to access your administrator dashboard.
+                </p>
+
+                <form id="adminLoginForm">
+
+                    <label for="adminEmail">Admin Email</label>
+
+                    <input
+                        type="email"
+                        id="adminEmail"
+                        placeholder="Enter admin email"
+                        required
+                    >
+
+                    <label for="adminPassword">Password</label>
+
+                    <input
+                        type="password"
+                        id="adminPassword"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                    <button type="submit" id="adminLoginButton">
+                        Sign In as Admin
+                    </button>
+
+                    <p id="adminLoginMessage" class="form-message"></p>
+
+                </form>
+
+                <p class="register-text">
+                    Not an admin?
+                    <a href="index.html">Student Login</a>
+                </p>
+
+                <p class="copyright">
+                    JP Student Event Hub | Administrator Access
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script type="module" src="js/admin-auth.js"></script>
+
+</body>
+</html>
